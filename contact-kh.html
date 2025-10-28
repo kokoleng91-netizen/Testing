@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ទំនាក់ទំនងមកកាន់ពួកយើង</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8UIDfMnUr_Y1wZYwcaAl_kNoeLq1ftDEgw&s">
+  <style>
+    /* ===== Dark Theme & Khmer Style ===== */
+    body {
+      margin: 0;
+      font-family: 'Khmer OS Battambang', 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    /* Header */
+    .site-header {
+      background: #1e293b;
+      color: #fff;
+      padding: 12px 0;
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.4rem;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .lang-switch a {
+      color: #e2e8f0;
+      margin-left: 8px;
+      text-decoration: none;
+    }
+    .lang-switch img {
+      vertical-align: middle;
+      border-radius: 2px;
+    }
+
+    /* ===== Contact Page ===== */
+    .contact-page {
+      padding: 60px 0;
+    }
+
+    .contact-hero {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .contact-hero h1 {
+      font-size: 2.4rem;
+      color: #f8fafc;
+      margin-bottom: 10px;
+    }
+
+    .contact-hero p {
+      max-width: 700px;
+      margin: 0 auto;
+      color: #cbd5e1;
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+      color: #f8fafc;
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+
+    .contact-info p {
+      color: #cbd5e1;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+
+    .contact-info a {
+      color: #38bdf8;
+      text-decoration: none;
+      margin-right: 10px;
+      transition: color 0.2s;
+    }
+
+    .contact-info a:hover {
+      color: #7dd3fc;
+    }
+
+    .social-links {
+      margin-top: 10px;
+    }
+
+    .contact-info img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 12px;
+      margin-top: 10px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+      object-fit: cover;
+    }
+
+    /* ===== Form Section ===== */
+    .contact-form form {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-form label {
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 12px 14px;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      font-size: 1rem;
+      color: #e2e8f0;
+      background-color: #0f172a;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 3px rgba(56,189,248,0.3);
+      background-color: #1e293b;
+    }
+
+    .contact-form button {
+      background-color: #38bdf8;
+      color: #0f172a;
+      font-weight: 600;
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+
+    .contact-form button:hover {
+      background-color: #7dd3fc;
+      transform: translateY(-1px);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .contact-info {
+        text-align: center;
+      }
+      .contact-info img {
+        margin: 20px auto 0;
+      }
+      .contact-hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">ម៉ាយឡូហ្គោ</a>
+      <nav class="lang-switch">
+        <a href="contact.html">
+          <img src="https://img.freepik.com/free-vector/illustration-uk-flag_53876-18166.jpg?w=740&q=80" width="30" alt="">
+          <!-- English -->
+        </a>
+        <a href="contact-kh.html" aria-current="page">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/1200px-Flag_of_Cambodia.svg.png" width="30" alt="">
+          <!-- ភាសាខ្មែរ -->
+        </a>
+      </nav>
+      <label class="hamburger">☰</label>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container contact-page">
+    <section class="contact-hero">
+      <h1>ទាក់ទងមកកាន់ពួកយើង</h1>
+      <p>យើងរីករាយទទួលសំណួររបស់អ្នក! ប្រសិនបើអ្នកមានសំណួរអំពីផលិតផល តម្លៃ ឬសេវាផ្សេងៗ សូមផ្ញើសារមកយើង។</p>
+    </section>
+
+    <section class="contact-grid">
+      <div class="contact-info">
+        <h2>ព័ត៌មានទំនាក់ទំនង</h2>
+        <p><strong>អ៊ីមែល៖</strong> <a href="#">kokoleng91@gmail.com</a></p>
+        <p><strong>ទូរស័ព្ទ៖</strong> 096 942 5656</p>
+        <p><strong>អាសយដ្ឋាន៖</strong> ភ្នំពេញ ប្រទេសកម្ពុជា</p>
+        <div class="social-links">
+          <a href="https://youtube.com/@lengserijas3701?si=9nrN4zmCyyQ4qSKq">🌐 វេបសាយ</a>
+          <a href="https://www.facebook.com/share/1AkLEwtzrx/?mibextid=wwXIfr">📘 ហ្វេសប៊ុក</a>
+          <a href="https://vt.tiktok.com/ZSBDMCkUa/">📸 អ៊ីនស្តាក្រាម</a>
+        </div>
+        <img src="/images/me.jpg" alt="រូបភាពអ្នកលក់" height="400">
+      </div>
+
+      <div class="contact-form">
+        <h2>ផ្ញើសារមកយើង</h2>
+        <form action="mailto:info@example.com" method="post" enctype="text/plain">
+          <label for="name">ឈ្មោះរបស់អ្នក</label>
+          <input type="text" id="name" name="name" placeholder="បញ្ជូលឈ្មោះ" required>
+
+          <label for="email">អ៊ីមែលរបស់អ្នក</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="message">សាររបស់អ្នក</label>
+          <textarea id="message" name="message" placeholder="សូមសរសេរសាររបស់អ្នកនៅទីនេះ..." rows="5" required></textarea>
+
+          <button type="submit" class="btn">ផ្ញើសារ</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" style="text-align:center; padding:20px 0; background:#1e293b; color:#94a3b8;">
+    <div class="container">
+      <p>&copy; ២០២៥ គេហទំព័ររបស់យើង — រក្សាសិទ្ធិគ្រប់យ៉ាង</p>
+    </div>
+  </footer>
+  <marquee direction="left" behavior="fly" scrollamount="15" onmouseover="this.stop()"  onmouseout="this.start()" style="background-color: green; font-size: 16px; color: aliceblue; font-family: Khmer OS Battambang; position: fixed; bottom: 0;">
+    បង្កើតដោយនិស្សិតឈ្មោះ ស្រ៊ន់ គឹមឡេង ក្រុមSW13 ឆ្នាំទី១ ឆមាសទី២ ជំនាន់ទី២៣ បង្រៀនដោយសាស្ត្រចារ្យ រី វិសាន មុខវិជ្ជា WD I Project Final នៃវិទ្យាស្ថានសុីតិក
+  </marquee>
+</body>
+</html>
